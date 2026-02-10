@@ -1,0 +1,880 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Real Estate Landing Page</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script>    
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'inter': ['Inter', 'sans-serif'],
+                        'playfair': ['Playfair Display', 'serif'],
+                    },
+                    colors: {
+                        'cream': '#F7F1E9',
+                        'dark-brown': '#2D1B11',
+                        'terracotta': '#8D5B42',
+                        'latte': '#BC9A7D',
+                        'pure-white': '#FFFFFF',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-playfair bg-cream dark:bg-gray-900 text-center md:text-left">
+    <!-- Navigation -->
+    <nav class="sticky top-0 bg-pure-white shadow-md z-50 rounded-3xl mx-4">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center">
+                    <h1 class="text-2xl font-bold text-dark-brown">CodeJokers</h1>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="text-latte hover:text-dark-brown transition">Home</a>
+                    <a href="#about" class="text-latte hover:text-dark-brown transition">About</a>
+                    <a href="#properties" class="text-latte hover:text-dark-brown transition">Properties</a>
+                    <a href="#contact" class="text-latte hover:text-dark-brown transition">Contact</a>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <button id="dark-mode-toggle" class="text-latte hover:text-dark-brown transition">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                    <button class="bg-terracotta text-pure-white px-4 py-2 rounded-3xl hover:bg-opacity-80 transition">Get Started</button>
+                    <div class="md:hidden">
+                        <button id="mobile-menu-button" class="text-latte hover:text-dark-brown">
+                            <i class="fas fa-bars"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="hidden md:hidden pb-4">
+                <a href="#home" class="block py-2 text-latte hover:text-dark-brown">Home</a>
+                <a href="#about" class="block py-2 text-latte hover:text-dark-brown">About</a>
+                <a href="#properties" class="block py-2 text-latte hover:text-dark-brown">Properties</a>
+                <a href="#contact" class="block py-2 text-latte hover:text-dark-brown">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative text-white min-h-screen flex items-center pb-32 md:pb-0">
+        <div class="swiper heroSwiper w-full h-full">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide relative bg-cover bg-center bg-no-repeat min-h-screen flex items-center" style="background-image: url('https://images.unsplash.com/photo-1600585154526-990dced4db0d?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80');">
+                    <div class="absolute inset-0 bg-black bg-opacity-50"></div>
+                    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center w-full py-8 md:py-0 pb-40 md:pb-0 z-10">
+                        <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 md:mb-6 text-center">Find Your Dream Home</h1>
+                        <p class="text-lg md:text-xl lg:text-2xl mb-8 md:mb-8 max-w-3xl mx-auto text-center">Discover the perfect property that matches your lifestyle. From cozy apartments to luxurious villas, we have it all.</p>
+                        <button class="bg-terracotta text-white px-6 md:px-8 py-3 rounded-lg text-base md:text-lg font-semibold hover:bg-opacity-80 transition text-center">Quick Now</button>
+                    </div>
+                </div>
+                <div class="swiper-slide relative bg-cover bg-center bg-no-repeat min-h-screen flex items-center" style="background-image: url('https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80');">
+                    <div class="absolute inset-0 bg-black bg-opacity-50"></div>
+                    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center w-full py-8 md:py-0 pb-40 md:pb-0 z-10">
+                        <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 md:mb-6 text-center">Luxury Living Awaits</h1>
+                        <p class="text-lg md:text-xl lg:text-2xl mb-8 md:mb-8 max-w-3xl mx-auto text-center">Experience premium properties with stunning views and modern amenities. Your perfect home is just a click away.</p>
+                        <button class="bg-terracotta text-white px-6 md:px-8 py-3 rounded-lg text-base md:text-lg font-semibold hover:bg-opacity-80 transition text-center" onclick="scrollToContact()">Explore Now</button>
+                    </div>
+                </div>
+                <div class="swiper-slide relative bg-cover bg-center bg-no-repeat min-h-screen flex items-center" style="background-image: url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80');">
+                    <div class="absolute inset-0 bg-black bg-opacity-50"></div>
+                    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center w-full py-8 md:py-0 pb-40 md:pb-0 z-10">
+                        <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 md:mb-6 text-center">Invest in Your Future</h1>
+                        <p class="text-lg md:text-xl lg:text-2xl mb-8 md:mb-8 max-w-3xl mx-auto text-center">Discover investment opportunities in prime locations. Build wealth with our expert real estate guidance.</p>
+                        <button class="bg-terracotta text-white px-6 md:px-8 py-3 rounded-lg text-base md:text-lg font-semibold hover:bg-opacity-80 transition text-center">Get Started</button>
+                    </div>
+                </div>
+                <div class="swiper-slide relative bg-cover bg-center bg-no-repeat min-h-screen flex items-center" style="background-image: url('https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80');">
+                    <div class="absolute inset-0 bg-black bg-opacity-50"></div>
+                    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center w-full py-8 md:py-0 pb-40 md:pb-0 z-10">
+                        <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 md:mb-6 text-center">Modern Living Spaces</h1>
+                        <p class="text-lg md:text-xl lg:text-2xl mb-8 md:mb-8 max-w-3xl mx-auto text-center">Experience contemporary design with cutting-edge architecture. Your dream home awaits in our exclusive collection.</p>
+                        <button class="bg-terracotta text-white px-6 md:px-8 py-3 rounded-lg text-base md:text-lg font-semibold hover:bg-opacity-80 transition text-center">View Collection</button>
+                    </div>
+                </div>
+                <div class="swiper-slide relative bg-cover bg-center bg-no-repeat min-h-screen flex items-center" style="background-image: url('https://images.unsplash.com/photo-1600585154526-990dced4db0d?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80');">
+                    <div class="absolute inset-0 bg-black bg-opacity-50"></div>
+                    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center w-full py-8 md:py-0 pb-40 md:pb-0 z-10">
+                        <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 md:mb-6 text-center">Family Homes</h1>
+                        <p class="text-lg md:text-xl lg:text-2xl mb-8 md:mb-8 max-w-3xl mx-auto text-center">Find the perfect family home with spacious layouts and family-friendly neighborhoods. Create lasting memories.</p>
+                        <button class="bg-terracotta text-white px-6 md:px-8 py-3 rounded-lg text-base md:text-lg font-semibold hover:bg-opacity-80 transition text-center">Find Family Homes</button>
+                    </div>
+                </div>
+                <div class="swiper-slide relative bg-cover bg-center bg-no-repeat min-h-screen flex items-center" style="background-image: url('https://images.unsplash.com/photo-1564013799919-ab600027ffc6?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80');">
+                    <div class="absolute inset-0 bg-black bg-opacity-50"></div>
+                    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center w-full py-8 md:py-0 pb-40 md:pb-0 z-10">
+                        <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 md:mb-6 text-center">Luxury Estates</h1>
+                        <p class="text-lg md:text-xl lg:text-2xl mb-8 md:mb-8 max-w-3xl mx-auto text-center">Indulge in luxury with our premium estate properties. Exceptional craftsmanship and breathtaking views.</p>
+                        <button class="bg-terracotta text-white px-6 md:px-8 py-3 rounded-lg text-base md:text-lg font-semibold hover:bg-opacity-80 transition text-center">Explore Estates</button>
+                    </div>
+                </div>
+                <div class="swiper-slide relative bg-cover bg-center bg-no-repeat min-h-screen flex items-center" style="background-image: url('https://images.unsplash.com/photo-1570129477492-45c003edd2be?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80');">
+                    <div class="absolute inset-0 bg-black bg-opacity-50"></div>
+                    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center w-full py-8 md:py-0 pb-40 md:pb-0 z-10">
+                        <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 md:mb-6 text-center">Urban Apartments</h1>
+                        <p class="text-lg md:text-xl lg:text-2xl mb-8 md:mb-8 max-w-3xl mx-auto text-center">Live in the heart of the city with our modern urban apartments. Convenience and style combined.</p>
+                        <button class="bg-terracotta text-white px-6 md:px-8 py-3 rounded-lg text-base md:text-lg font-semibold hover:bg-opacity-80 transition text-center">City Living</button>
+                    </div>
+                </div>
+                <div class="swiper-slide relative bg-cover bg-center bg-no-repeat min-h-screen flex items-center" style="background-image: url('https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80');">
+                    <div class="absolute inset-0 bg-black bg-opacity-50"></div>
+                    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center w-full py-8 md:py-0 pb-40 md:pb-0 z-10">
+                        <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 md:mb-6 text-center">Coastal Properties</h1>
+                        <p class="text-lg md:text-xl lg:text-2xl mb-8 md:mb-8 max-w-3xl mx-auto text-center">Wake up to ocean views with our stunning coastal properties. Paradise is closer than you think.</p>
+                        <button class="bg-terracotta text-white px-6 md:px-8 py-3 rounded-lg text-base md:text-lg font-semibold hover:bg-opacity-80 transition text-center">Beach Homes</button>
+                    </div>
+                </div>
+                <div class="swiper-slide relative bg-cover bg-center bg-no-repeat min-h-screen flex items-center" style="background-image: url('https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80');">
+                    <div class="absolute inset-0 bg-black bg-opacity-50"></div>
+                    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center w-full py-8 md:py-0 pb-40 md:pb-0 z-10">
+                        <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 md:mb-6 text-center">Country Retreats</h1>
+                        <p class="text-lg md:text-xl lg:text-2xl mb-8 md:mb-8 max-w-3xl mx-auto text-center">Escape to tranquility with our beautiful country properties. Peaceful living in natural surroundings.</p>
+                        <button class="bg-terracotta text-white px-6 md:px-8 py-3 rounded-lg text-base md:text-lg font-semibold hover:bg-opacity-80 transition text-center">Rural Living</button>
+                    </div>
+                </div>
+                <div class="swiper-slide relative bg-cover bg-center bg-no-repeat min-h-screen flex items-center" style="background-image: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80');">
+                    <div class="absolute inset-0 bg-black bg-opacity-50"></div>
+                    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center w-full py-8 md:py-0 pb-40 md:pb-0 z-10">
+                        <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 md:mb-6 text-center">Historic Homes</h1>
+                        <p class="text-lg md:text-xl lg:text-2xl mb-8 md:mb-8 max-w-3xl mx-auto text-center">Own a piece of history with our beautifully preserved historic homes. Timeless elegance and character.</p>
+                        <button class="bg-terracotta text-white px-6 md:px-8 py-3 rounded-lg text-base md:text-lg font-semibold hover:bg-opacity-80 transition text-center">Historic Properties</button>
+                    </div>
+                </div>
+            </div>
+            <div class="swiper-pagination"></div>
+        </div>
+        <!-- Floating Search Bar -->
+        <div class="absolute bottom-0 left-1/2 transform -translate-x-1/2 translate-y-1/2 bg-white dark:bg-gray-800 rounded-lg shadow-lg p-4 md:p-6 w-full max-w-sm md:max-w-4xl z-20">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-2 md:gap-4">
+                <div>
+                    <label class="block text-xs md:text-sm font-medium text-dark-brown dark:text-gray-300 mb-1">Location</label>
+                    <input type="text" placeholder="Enter location" class="w-full px-2 md:px-3 py-1 md:py-2 text-sm border border-gray-300 dark:border-gray-600 rounded-md focus:outline-none focus:ring-2 focus:ring-teal-dark bg-white dark:bg-gray-700 text-gray-900 dark:text-white">
+                </div>
+                <div>
+                    <label class="block text-xs md:text-sm font-medium text-dark-brown dark:text-gray-300 mb-1">Property Type</label>
+                    <select class="w-full px-2 md:px-3 py-1 md:py-2 text-sm border border-gray-300 dark:border-gray-600 rounded-md focus:outline-none focus:ring-2 focus:ring-teal-dark bg-white dark:bg-gray-700 text-gray-900 dark:text-white">
+                        <option>Apartment</option>
+                        <option>House</option>
+                        <option>Villa</option>
+                        <option>Condo</option>
+                    </select>
+                </div>
+                <div>
+                    <label class="block text-xs md:text-sm font-medium text-dark-brown dark:text-gray-300 mb-1">Price Range</label>
+                    <select class="w-full px-2 md:px-3 py-1 md:py-2 text-sm border border-gray-300 dark:border-gray-600 rounded-md focus:outline-none focus:ring-2 focus:ring-teal-dark bg-white dark:bg-gray-700 text-gray-900 dark:text-white">
+                        <option>$0 - $100k</option>
+                        <option>$100k - $500k</option>
+                        <option>$500k - $1M</option>
+                        <option>$1M+</option>
+                    </select>
+                </div>
+                <div class="flex items-end">
+                    <button class="w-full bg-teal-dark text-white px-3 md:px-4 py-1 md:py-2 text-sm md:text-base rounded-md hover:bg-teal-700 transition">Search</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Spacer for floating search -->
+    <div class="h-20"></div>
+
+    <!-- Featured Listings -->
+    <section id="properties" class="py-16 bg-mint">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-center text-teal-dark mb-12">Featured Listings</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Listing 1 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg hover:scale-105 transition transform duration-300">
+                    <img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Modern Apartment" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-teal-dark mb-2">Modern Downtown Apartment</h3>
+                        <p class="text-gray-600 mb-4">Spacious 2-bedroom apartment with city views and modern amenities.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-coral">$450,000</span>
+                            <button class="bg-teal-dark text-white px-4 py-2 rounded-lg hover:bg-teal-700 transition">View</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Listing 2 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg hover:scale-105 transition transform duration-300">
+                    <img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Suburban House" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-teal-dark mb-2">Cozy Suburban House</h3>
+                        <p class="text-gray-600 mb-4">Charming 3-bedroom house with a large backyard and garage.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-coral">$320,000</span>
+                            <button class="bg-teal-dark text-white px-4 py-2 rounded-lg hover:bg-teal-700 transition">View</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Listing 3 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg hover:scale-105 transition transform duration-300">
+                    <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Luxury Villa" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-teal-dark mb-2">Luxury Beachfront Villa</h3>
+                        <p class="text-gray-600 mb-4">Stunning 4-bedroom villa with ocean views and private pool.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-coral">$1,200,000</span>
+                            <button class="bg-teal-dark text-white px-4 py-2 rounded-lg hover:bg-teal-700 transition">View</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services/About Section -->
+    <section id="about" class="py-16 bg-white dark:bg-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <div class="text-center">
+                <h2 class="text-3xl font-bold text-teal-dark mb-6">Why Choose Us?</h2>
+                <p class="text-gray-600 text-lg mb-8">We provide exceptional real estate services with a focus on customer satisfaction. Our experienced team is dedicated to helping you find the perfect property.</p>
+                <ul class="flex flex-row flex-wrap justify-center gap-4 md:flex-col md:space-y-4">
+                    <li class="flex items-center justify-center text-center md:justify-start md:text-left">
+                        <i class="fas fa-check-circle text-coral mr-3"></i>
+                        <span class="text-dark-brown">Property Management</span>
+                    </li>
+                    <li class="flex items-center justify-center text-center md:justify-start md:text-left">
+                        <i class="fas fa-check-circle text-coral mr-3"></i>
+                        <span class="text-dark-brown">Fast Approval Process</span>
+                    </li>
+                    <li class="flex items-center justify-center text-center md:justify-start md:text-left">
+                        <i class="fas fa-check-circle text-coral mr-3"></i>
+                        <span class="text-dark-brown">Expert Guidance</span>
+                    </li>
+                    <li class="flex items-center justify-center text-center md:justify-start md:text-left">
+                        <i class="fas fa-check-circle text-coral mr-3"></i>
+                        <span class="text-dark-brown">24/7 Support</span>
+                    </li>
+                </ul>
+            </div>
+                <div class="text-center">
+                    <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Real Estate Services" class="rounded-lg shadow-md">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Available Properties Carousel -->
+    <section class="py-16 bg-cream">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-center text-dark-brown mb-12">Available Properties</h2>
+            <div class="swiper imageCarouselSwiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <div class="bg-pure-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-all duration-300">
+                            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Property 1" class="w-full h-80 object-cover hover:scale-105 transition-transform duration-300">
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="bg-pure-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-all duration-300">
+                            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Property 2" class="w-full h-80 object-cover hover:scale-105 transition-transform duration-300">
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="bg-pure-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-all duration-300">
+                            <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Property 3" class="w-full h-80 object-cover hover:scale-105 transition-transform duration-300">
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="bg-pure-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-all duration-300">
+                            <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Property 4" class="w-full h-80 object-cover hover:scale-105 transition-transform duration-300">
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="bg-pure-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-all duration-300">
+                            <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Property 5" class="w-full h-80 object-cover hover:scale-105 transition-transform duration-300">
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="bg-pure-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-all duration-300">
+                            <img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Property 6" class="w-full h-80 object-cover hover:scale-105 transition-transform duration-300">
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="bg-pure-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-all duration-300">
+                            <img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Property 7" class="w-full h-80 object-cover hover:scale-105 transition-transform duration-300">
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="bg-pure-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-all duration-300">
+                            <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Property 8" class="w-full h-80 object-cover hover:scale-105 transition-transform duration-300">
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="bg-pure-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-all duration-300">
+                            <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Property 9" class="w-full h-80 object-cover hover:scale-105 transition-transform duration-300">
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="bg-pure-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-all duration-300">
+                            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Property 10" class="w-full h-80 object-cover hover:scale-105 transition-transform duration-300">
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="bg-pure-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-all duration-300">
+                            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Property 11" class="w-full h-80 object-cover hover:scale-105 transition-transform duration-300">
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="bg-pure-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-all duration-300">
+                            <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Property 12" class="w-full h-80 object-cover hover:scale-105 transition-transform duration-300">
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="bg-pure-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-all duration-300">
+                            <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Property 13" class="w-full h-80 object-cover hover:scale-105 transition-transform duration-300">
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="bg-pure-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-all duration-300">
+                            <img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Property 14" class="w-full h-80 object-cover hover:scale-105 transition-transform duration-300">
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="bg-pure-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-all duration-300">
+                            <img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Property 15" class="w-full h-80 object-cover hover:scale-105 transition-transform duration-300">
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="bg-pure-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-all duration-300">
+                            <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Property 16" class="w-full h-80 object-cover hover:scale-105 transition-transform duration-300">
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="bg-pure-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-all duration-300">
+                            <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Property 17" class="w-full h-80 object-cover hover:scale-105 transition-transform duration-300">
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="bg-pure-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-all duration-300">
+                            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Property 18" class="w-full h-80 object-cover hover:scale-105 transition-transform duration-300">
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="bg-pure-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-all duration-300">
+                            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Property 19" class="w-full h-80 object-cover hover:scale-105 transition-transform duration-300">
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="bg-pure-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-all duration-300">
+                            <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Property 20" class="w-full h-80 object-cover hover:scale-105 transition-transform duration-300">
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="bg-pure-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-all duration-300">
+                            <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Property 21" class="w-full h-80 object-cover hover:scale-105 transition-transform duration-300">
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="bg-pure-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-all duration-300">
+                            <img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Property 22" class="w-full h-80 object-cover hover:scale-105 transition-transform duration-300">
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="bg-pure-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-all duration-300">
+                            <img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Property 23" class="w-full h-80 object-cover hover:scale-105 transition-transform duration-300">
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="bg-pure-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-all duration-300">
+                            <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Property 24" class="w-full h-80 object-cover hover:scale-105 transition-transform duration-300">
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="bg-pure-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-all duration-300">
+                            <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Property 25" class="w-full h-80 object-cover hover:scale-105 transition-transform duration-300">
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="bg-pure-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-all duration-300">
+                            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Property 26" class="w-full h-80 object-cover hover:scale-105 transition-transform duration-300">
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="bg-pure-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-all duration-300">
+                            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Property 27" class="w-full h-80 object-cover hover:scale-105 transition-transform duration-300">
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="bg-pure-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-all duration-300">
+                            <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Property 28" class="w-full h-80 object-cover hover:scale-105 transition-transform duration-300">
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="bg-pure-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-all duration-300">
+                            <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Property 29" class="w-full h-80 object-cover hover:scale-105 transition-transform duration-300">
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="bg-pure-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-all duration-300">
+                            <img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Property 30" class="w-full h-80 object-cover hover:scale-105 transition-transform duration-300">
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-button-next text-dark-brown"></div>
+                <div class="swiper-button-prev text-dark-brown"></div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Gallery Section -->
+    <section class="py-16 bg-mint">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <div class="lg:col-span-1">
+                    <div class="bg-teal-dark text-white p-8 rounded-lg">
+                        <h2 class="text-3xl font-bold mb-4 text-terracotta">Explore Our Properties</h2>
+                        <p class="text-lg mb-6 text-terracotta">Browse through our extensive collection of premium properties. From urban apartments to countryside estates, find your ideal home.</p>
+                        <button class="bg-terracotta text-pure-white px-6 py-3 rounded-lg hover:bg-opacity-80 transition">View All Properties</button>
+                    </div>
+                </div>
+                <div class="lg:col-span-2">
+                    <div class="grid grid-cols-2 gap-4">
+                        <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Property 1" class="rounded-lg shadow-md hover:shadow-lg transition">
+                        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Property 2" class="rounded-lg shadow-md hover:shadow-lg transition mt-8">
+                        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Property 3" class="rounded-lg shadow-md hover:shadow-lg transition">
+                        <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Property 4" class="rounded-lg shadow-md hover:shadow-lg transition mt-8">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-16 bg-white dark:bg-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-center text-teal-dark mb-12">What Our Clients Say</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-gray-50 p-6 rounded-lg shadow-md">
+                    <div class="flex items-center mb-4">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" alt="Client 1" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-semibold text-teal-dark">John Doe</h4>
+                            <p class="text-sm text-gray-600">Home Buyer</p>
+                        </div>
+                    </div>
+                    <p class="text-dark-brown">"RealEstate helped me find my dream home in just two weeks. Their service was exceptional!"</p>
+                    <div class="flex text-coral mt-4">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-lg shadow-md">
+                    <div class="flex items-center mb-4">
+                        <img src="https://i.pinimg.com/736x/88/c1/2c/88c12c0d8a371e1521fe89609d6785db.jpg" alt="Client 2" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-semibold text-teal-dark">Jane Smith</h4>
+                            <p class="text-sm text-gray-600">Property Seller</p>
+                        </div>
+                    </div>
+                    <p class="text-dark-brown">"Selling my property was stress-free thanks to the RealEstate team. Highly recommended!"</p>
+                    <div class="flex text-coral mt-4">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-lg shadow-md">
+                    <div class="flex items-center mb-4">
+                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" alt="Client 3" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-semibold text-teal-dark">Mike Johnson</h4>
+                            <p class="text-sm text-gray-600">Investor</p>
+                        </div>
+                    </div>
+                    <p class="text-dark-brown">"Their market insights and guidance helped me make smart investment decisions."</p>
+                    <div class="flex text-coral mt-4">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-16 bg-mint">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-center text-teal-dark mb-12">Frequently Asked Questions</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h3 class="text-xl font-semibold text-teal-dark mb-4">How do I search for properties?</h3>
+                    <p class="text-dark-brown">Use our advanced search bar on the homepage to filter properties by location, type, and price range.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h3 class="text-xl font-semibold text-teal-dark mb-4">What services do you offer?</h3>
+                    <p class="text-dark-brown">We offer property buying, selling, renting, and investment consultation services.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h3 class="text-xl font-semibold text-teal-dark mb-4">How long does the buying process take?</h3>
+                    <p class="text-dark-brown">The process typically takes 30-60 days, depending on financing and inspections.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h3 class="text-xl font-semibold text-teal-dark mb-4">Do you provide virtual tours?</h3>
+                    <p class="text-dark-brown">Yes, we offer virtual tours for most of our listed properties.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section id="contact-form" class="py-16 bg-white dark:bg-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <div>
+                    <h2 class="text-3xl font-bold text-teal-dark mb-6">Get In Touch</h2>
+                    <p class="text-gray-600 text-lg mb-8">Have questions or need assistance? Contact us today and our team will get back to you shortly.</p>
+                    <div class="space-y-4">
+                        <div class="flex items-center">
+                            <i class="fas fa-phone text-coral mr-3"></i>
+                            <span class="text-dark-brown text-center md:text-left">(555) 123-4567</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-envelope text-coral mr-3"></i>
+                            <span class="text-dark-brown text-center md:text-left">info@realestate.com</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-map-marker-alt text-coral mr-3"></i>
+                            <span class="text-dark-brown text-center md:text-left">123 Main St, City, State 12345</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-gray-50 p-8 rounded-lg shadow-md">
+                    <form class="space-y-6">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-sm font-medium text-dark-brown mb-1">First Name</label>
+                                <input type="text" class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-teal-dark">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-dark-brown mb-1">Last Name</label>
+                                <input type="text" class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-teal-dark">
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-dark-brown mb-1">Email</label>
+                            <input type="email" class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-teal-dark">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-dark-brown mb-1">Phone</label>
+                            <input type="tel" class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-teal-dark">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-dark-brown mb-1">Message</label>
+                            <textarea rows="4" class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-teal-dark"></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-terracotta text-white px-4 py-2 rounded-md hover:bg-opacity-80 transition">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Property Modal -->
+    <div id="propertyModal" class="fixed inset-0 bg-black bg-opacity-50 hidden z-50">
+        <div class="flex items-center justify-center min-h-screen p-4">
+            <div class="bg-white dark:bg-gray-800 rounded-lg shadow-lg max-w-4xl w-full max-h-screen overflow-y-auto">
+                <div class="relative">
+                    <button id="closeModal" class="absolute top-4 right-4 text-gray-500 hover:text-gray-700 dark:text-gray-300 dark:hover:text-gray-100">
+                        <i class="fas fa-times text-2xl"></i>
+                    </button>
+                    <img id="modalImage" src="" alt="Property Image" class="w-full h-64 object-cover rounded-t-lg">
+                    <div class="p-8">
+                        <h2 id="modalTitle" class="text-3xl font-bold text-teal-dark mb-4"></h2>
+                        <p id="modalPrice" class="text-2xl font-bold text-coral mb-6"></p>
+                        <p id="modalDescription" class="text-dark-brown dark:text-gray-300 mb-6"></p>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <h3 class="text-xl font-semibold text-teal-dark mb-3">Property Details</h3>
+                                <ul id="modalDetails" class="space-y-2 text-dark-brown dark:text-gray-300"></ul>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-semibold text-teal-dark mb-3">Features</h3>
+                                <ul id="modalFeatures" class="space-y-2 text-dark-brown dark:text-gray-300"></ul>
+                            </div>
+                        </div>
+                        <div class="mt-8">
+                            <button class="bg-teal-dark text-white px-6 py-3 rounded-lg hover:bg-teal-700 transition mr-4">Contact Agent</button>
+                            <button class="bg-coral text-white px-6 py-3 rounded-lg hover:bg-red-600 transition">Schedule Tour</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer id="contact" class="bg-teal-dark text-white py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p>&copy; 2023 RealEstate. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="fixed bottom-8 right-8 bg-terracotta text-white p-3 rounded-full shadow-lg hover:bg-opacity-80 transition opacity-0 pointer-events-none">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script>
+        // Mobile menu toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Dark mode toggle
+        const darkModeToggle = document.getElementById('dark-mode-toggle');
+
+        // Check for saved theme preference or default to light mode
+        const currentTheme = localStorage.getItem('theme') || 'light';
+        if (currentTheme === 'dark') {
+            document.documentElement.classList.add('dark');
+        }
+
+        darkModeToggle.addEventListener('click', () => {
+            document.documentElement.classList.toggle('dark');
+            const theme = document.documentElement.classList.contains('dark') ? 'dark' : 'light';
+            localStorage.setItem('theme', theme);
+        });
+
+        // Initialize Swiper for Hero Banner
+        const heroSwiper = new Swiper('.heroSwiper', {
+            slidesPerView: 1,
+            loop: true,
+            autoplay: {
+                delay: 5000,
+                disableOnInteraction: false,
+            },
+            pagination: {
+                el: '.swiper-pagination',
+                clickable: true,
+            },
+            effect: 'fade',
+            fadeEffect: {
+                crossFade: true
+            },
+        });
+
+        // Initialize Swiper for Available Properties Carousel
+        const swiper = new Swiper('.availablePropertiesSwiper', {
+            slidesPerView: 1,
+            spaceBetween: 10,
+            loop: true,
+            navigation: {
+                nextEl: '.swiper-button-next',
+                prevEl: '.swiper-button-prev',
+            },
+            breakpoints: {
+                640: {
+                    slidesPerView: 2,
+                    spaceBetween: 20,
+                },
+                768: {
+                    slidesPerView: 4,
+                    spaceBetween: 30,
+                },
+            },
+        });
+
+        // Initialize Swiper for Property Gallery Carousel
+        const imageCarouselSwiper = new Swiper('.imageCarouselSwiper', {
+            slidesPerView: 1,
+            spaceBetween: 10,
+            loop: true,
+            navigation: {
+                nextEl: '.swiper-button-next',
+                prevEl: '.swiper-button-prev',
+            },
+            breakpoints: {
+                640: {
+                    slidesPerView: 2,
+                    spaceBetween: 20,
+                },
+                768: {
+                    slidesPerView: 4,
+                    spaceBetween: 30,
+                },
+            },
+        });
+
+        // Property data
+        const properties = {
+            1: {
+                title: "Modern Downtown Apartment",
+                price: "$450,000",
+                description: "Spacious 2-bedroom apartment with city views and modern amenities. Perfect for urban living with easy access to public transportation and local attractions.",
+                details: ["2 Bedrooms", "2 Bathrooms", "1,200 sq ft", "City View", "Modern Kitchen"],
+                features: ["Air Conditioning", "In-unit Laundry", "Balcony", "Parking Space", "Gym Access"]
+            },
+            2: {
+                title: "Cozy Suburban House",
+                price: "$320,000",
+                description: "Charming 3-bedroom house with a large backyard and garage. Ideal for families looking for a peaceful neighborhood with good schools nearby.",
+                details: ["3 Bedrooms", "2 Bathrooms", "1,800 sq ft", "Large Backyard", "Attached Garage"],
+                features: ["Fireplace", "Updated Kitchen", "Deck", "Garden", "Quiet Neighborhood"]
+            },
+            3: {
+                title: "Luxury Beachfront Villa",
+                price: "$1,200,000",
+                description: "Stunning 4-bedroom villa with ocean views and private pool. Experience luxury living with premium finishes and breathtaking scenery.",
+                details: ["4 Bedrooms", "3 Bathrooms", "3,000 sq ft", "Ocean View", "Private Pool"],
+                features: ["Spa Bathroom", "Home Theater", "Wine Cellar", "Smart Home System", "Gated Community"]
+            },
+            4: {
+                title: "Contemporary Condo",
+                price: "$280,000",
+                description: "Sleek contemporary condo in a high-rise building with panoramic city views. Modern design meets urban convenience.",
+                details: ["2 Bedrooms", "2 Bathrooms", "1,100 sq ft", "City Views", "High-rise Building"],
+                features: ["Floor-to-ceiling Windows", "Stainless Steel Appliances", "Concierge Service", "Rooftop Terrace", "Fitness Center"]
+            },
+            5: {
+                title: "Rustic Country Estate",
+                price: "$750,000",
+                description: "Expansive country estate with acres of land, perfect for those seeking privacy and space. Features include a barn and multiple outbuildings.",
+                details: ["5 Bedrooms", "4 Bathrooms", "4,500 sq ft", "10 Acres Land", "Barn"],
+                features: ["Horse Stable", "Pond", "Fruit Orchard", "Workshop", "Secluded Location"]
+            },
+            6: {
+                title: "Penthouse Suite",
+                price: "$950,000",
+                description: "Exclusive penthouse suite with rooftop terrace and 360-degree views. The epitome of luxury living in the city.",
+                details: ["3 Bedrooms", "3 Bathrooms", "2,200 sq ft", "Rooftop Terrace", "360° Views"],
+                features: ["Private Elevator", "Chef's Kitchen", "Wine Storage", "Home Office", "City Skyline Views"]
+            },
+            7: {
+                title: "Victorian Townhouse",
+                price: "$420,000",
+                description: "Beautifully restored Victorian townhouse with original architectural details and modern updates. Historic charm meets contemporary comfort.",
+                details: ["4 Bedrooms", "2.5 Bathrooms", "2,400 sq ft", "Historic District", "Restored Details"],
+                features: ["Original Hardwood Floors", "Fireplace", "Updated Plumbing", "Garden Patio", "Period Molding"]
+            },
+            8: {
+                title: "Mountain Retreat Cabin",
+                price: "$380,000",
+                description: "Cozy mountain retreat cabin surrounded by nature. Perfect for weekend getaways or full-time living away from the city bustle.",
+                details: ["3 Bedrooms", "2 Bathrooms", "1,600 sq ft", "Mountain Views", "Wooded Lot"],
+                features: ["Stone Fireplace", "Hot Tub", "Hiking Trails Access", "Wood Stove", "Peaceful Setting"]
+            },
+            9: {
+                title: "Urban Loft",
+                price: "$550,000",
+                description: "Stylish urban loft in the heart of the city. High ceilings, exposed brick, and modern finishes.",
+                details: ["2 Bedrooms", "2 Bathrooms", "1,500 sq ft", "City Center", "Exposed Brick"],
+                features: ["High Ceilings", "Modern Kitchen", "Rooftop Access", "Bike Storage", "Pet Friendly"]
+            },
+            10: {
+                title: "Suburban Family Home",
+                price: "$400,000",
+                description: "Spacious family home in a quiet suburb. Perfect for growing families with plenty of space.",
+                details: ["4 Bedrooms", "3 Bathrooms", "2,200 sq ft", "Quiet Street", "Large Yard"],
+                features: ["Updated Kitchen", "Family Room", "Garage", "Backyard", "Good Schools"]
+            },
+            11: {
+                title: "Luxury Condo",
+                price: "$700,000",
+                description: "Elegant luxury condo with premium amenities. Enjoy the best of city living.",
+                details: ["3 Bedrooms", "2 Bathrooms", "1,800 sq ft", "Downtown", "Concierge"],
+                features: ["Gym", "Pool", "Valet Parking", "Rooftop Terrace", "24/7 Security"]
+            },
+            12: {
+                title: "Country Cottage",
+                price: "$250,000",
+                description: "Charming country cottage with garden. Ideal for those seeking a peaceful rural lifestyle.",
+                details: ["2 Bedrooms", "1 Bathroom", "1,000 sq ft", "Garden", "Rural Area"],
+                features: ["Fireplace", "Garden", "Wood Floors", "Peaceful", "Affordable"]
+            }
+        };
+
+        // Modal functionality
+        const modal = document.getElementById('propertyModal');
+        const closeModal = document.getElementById('closeModal');
+        const modalImage = document.getElementById('modalImage');
+        const modalTitle = document.getElementById('modalTitle');
+        const modalPrice = document.getElementById('modalPrice');
+        const modalDescription = document.getElementById('modalDescription');
+        const modalDetails = document.getElementById('modalDetails');
+        const modalFeatures = document.getElementById('modalFeatures');
+
+        // Add click event to carousel slides
+        document.querySelectorAll('.swiper-slide').forEach(slide => {
+            slide.addEventListener('click', function() {
+                const propertyId = this.getAttribute('data-property-id');
+                const property = properties[propertyId];
+
+                if (property) {
+                    modalImage.src = this.querySelector('img').src;
+                    modalTitle.textContent = property.title;
+                    modalPrice.textContent = property.price;
+                    modalDescription.textContent = property.description;
+
+                    modalDetails.innerHTML = property.details.map(detail => `<li>• ${detail}</li>`).join('');
+                    modalFeatures.innerHTML = property.features.map(feature => `<li>• ${feature}</li>`).join('');
+
+                    modal.classList.remove('hidden');
+                }
+            });
+        });
+
+        // Close modal functionality
+        closeModal.addEventListener('click', () => {
+            modal.classList.add('hidden');
+        });
+
+        modal.addEventListener('click', (e) => {
+            if (e.target === modal) {
+                modal.classList.add('hidden');
+            }
+        });
+
+        // Back to Top Button functionality
+        const backToTopButton = document.getElementById('back-to-top');
+
+        window.addEventListener('scroll', () => {
+            if (window.pageYOffset > 300) {
+                backToTopButton.classList.remove('opacity-0', 'pointer-events-none');
+                backToTopButton.classList.add('opacity-100', 'pointer-events-auto');
+            } else {
+                backToTopButton.classList.remove('opacity-100', 'pointer-events-auto');
+                backToTopButton.classList.add('opacity-0', 'pointer-events-none');
+            }
+        });
+
+        backToTopButton.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+    </script>
+</body>
+</html>
